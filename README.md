@@ -5,7 +5,7 @@ A fan-made browser railway strategy game. Drive an ordinary express from New Del
 ## Play
 
 Open `index.html` in a browser, or play the GitHub Pages link for this repository.
-https://harshsinghh754.github.io/Indian-Railways-Overtake-Challenge-/
+https://harshsinghh754.github.io/Indian-Railways-Overtake-Challenge-/ 
 
 
 ## Modes
